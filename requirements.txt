@@ -1,0 +1,10 @@
+tweepy
+facebook-scraper  # for facebook scrapping
+lxml[html_clean] # for facebok scrapping 
+python-dotenv
+playwright
+instaloader # for instagram scrapping
+httpx
+instagramy
+instascrape
+instaloader

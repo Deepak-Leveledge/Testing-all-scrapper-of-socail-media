@@ -1,0 +1,15 @@
+2025-04-10 11:16:51,740 - Starting the Twitter stream...
+2025-04-10 11:16:51,740 - Stream crashed: StreamingClient.__init__() missing 1 required positional argument: 'bearer_token'
+2025-04-10 11:17:51,740 - Starting the Twitter stream...
+2025-04-10 11:17:51,740 - Stream crashed: StreamingClient.__init__() missing 1 required positional argument: 'bearer_token'
+2025-04-10 11:18:06,177 - Stream stopped by user
+2025-04-10 12:58:02,260 - Unexpected error: 403 Forbidden
+When authenticating requests to the Twitter API v2 endpoints, you must use keys and tokens from a Twitter developer App that is attached to a Project. You can create a project via the developer portal.
+2025-04-10 13:58:33,264 - Unexpected error: 401 Unauthorized
+Unauthorized
+2025-04-10 14:01:17,902 - Unexpected error: 403 Forbidden
+When authenticating requests to the Twitter API v2 endpoints, you must use keys and tokens from a Twitter developer App that is attached to a Project. You can create a project via the developer portal.
+2025-04-10 14:02:32,332 - Unexpected error: 403 Forbidden
+When authenticating requests to the Twitter API v2 endpoints, you must use keys and tokens from a Twitter developer App that is attached to a Project. You can create a project via the developer portal.
+2025-04-10 14:13:03,719 - Unexpected error: 403 Forbidden
+When authenticating requests to the Twitter API v2 endpoints, you must use keys and tokens from a Twitter developer App that is attached to a Project. You can create a project via the developer portal.
